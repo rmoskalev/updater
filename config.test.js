@@ -10,7 +10,7 @@ const config = JSON.parse(
 const legacyIos = {
   enabled: true,
   minVersion: "1.0.44",
-  latestVersion: "1.1.9",
+  latestVersion: "1.1.11",
   storeDeepLink: "itms-apps://apps.apple.com/app/id6749572182",
   storeWebUrl: "https://apps.apple.com/app/id6749572182",
   messages: {
@@ -31,7 +31,7 @@ const legacyIos = {
 const legacyAndroid = {
   enabled: true,
   minVersion: "1.0.44",
-  latestVersion: "1.1.5",
+  latestVersion: "1.1.11",
   storeDeepLink: "market://details?id=com.goldtech.goldline",
   storeWebUrl: "https://play.google.com/store/apps/details?id=com.goldtech.goldline&pli=1",
   messages: {
@@ -87,22 +87,22 @@ test("updater publishes the v2 brand policy matrix while preserving Goldline roo
   ]);
   assert.deepEqual(config.brands, {
     goldline: {
-      platforms: { ios: policy("1.0.44", "1.1.9"), android: policy("1.0.44", "1.1.6") },
+      platforms: { ios: policy("1.0.44", "1.1.11"), android: policy("1.0.44", "1.1.11") },
     },
     aurumline: {
-      platforms: { ios: policy("1.0.0", "1.0.68"), android: policy("1.0.0", "1.0.68") },
+      platforms: { ios: policy("1.0.0", "1.0.69"), android: policy("1.0.0", "1.0.69") },
     },
     aurumlight: {
-      platforms: { ios: policy("1.0.0", "1.1.9"), android: policy("1.0.0", "1.1.6") },
+      platforms: { ios: policy("1.0.0", "1.1.11"), android: policy("1.0.0", "1.1.11") },
     },
     faceconcept: {
-      platforms: { ios: policy("1.0.0", "1.1.9"), android: policy("1.0.0", "1.1.6") },
+      platforms: { ios: policy("1.0.0", "1.1.11"), android: policy("1.0.0", "1.1.11") },
     },
     vozrastanet: {
-      platforms: { ios: policy("1.0.0", "1.1.9") },
+      platforms: { ios: policy("1.0.0", "1.1.11") },
     },
     offlabel: {
-      platforms: { ios: policy("1.0.0", "1.1.9") },
+      platforms: { ios: policy("1.0.0", "1.1.11") },
     },
   });
 });

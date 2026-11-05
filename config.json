@@ -3,7 +3,7 @@
   "ios": {
     "enabled": true,
     "minVersion": "1.0.44",
-    "latestVersion": "1.1.9",
+    "latestVersion": "1.1.11",
     "storeDeepLink": "itms-apps://apps.apple.com/app/id6749572182",
     "storeWebUrl": "https://apps.apple.com/app/id6749572182",
     "messages": {
@@ -23,7 +23,7 @@
   "android": {
     "enabled": true,
     "minVersion": "1.0.44",
-    "latestVersion": "1.1.5",
+    "latestVersion": "1.1.11",
     "storeDeepLink": "market://details?id=com.goldtech.goldline",
     "storeWebUrl": "https://play.google.com/store/apps/details?id=com.goldtech.goldline&pli=1",
     "messages": {
@@ -46,7 +46,7 @@
         "ios": {
           "enabled": true,
           "minVersion": "1.0.44",
-          "latestVersion": "1.1.9",
+          "latestVersion": "1.1.11",
           "messages": {
             "critical": {
               "title": "Необходимо обновление",
@@ -64,7 +64,7 @@
         "android": {
           "enabled": true,
           "minVersion": "1.0.44",
-          "latestVersion": "1.1.6",
+          "latestVersion": "1.1.11",
           "messages": {
             "critical": {
               "title": "Необходимо обновление",
@@ -104,7 +104,7 @@
         "android": {
           "enabled": true,
           "minVersion": "1.0.0",
-          "latestVersion": "1.0.68",
+          "latestVersion": "1.0.69",
           "messages": {
             "critical": {
               "title": "Необходимо обновление",
@@ -126,7 +126,7 @@
         "ios": {
           "enabled": true,
           "minVersion": "1.0.0",
-          "latestVersion": "1.1.9",
+          "latestVersion": "1.1.11",
           "messages": {
             "critical": {
               "title": "Необходимо обновление",
@@ -144,7 +144,7 @@
         "android": {
           "enabled": true,
           "minVersion": "1.0.0",
-          "latestVersion": "1.1.6",
+          "latestVersion": "1.1.11",
           "messages": {
             "critical": {
               "title": "Необходимо обновление",
@@ -166,7 +166,7 @@
         "ios": {
           "enabled": true,
           "minVersion": "1.0.0",
-          "latestVersion": "1.1.9",
+          "latestVersion": "1.1.11",
           "messages": {
             "critical": {
               "title": "Необходимо обновление",
@@ -184,7 +184,7 @@
         "android": {
           "enabled": true,
           "minVersion": "1.0.0",
-          "latestVersion": "1.1.6",
+          "latestVersion": "1.1.11",
           "messages": {
             "critical": {
               "title": "Необходимо обновление",
@@ -206,7 +206,7 @@
         "ios": {
           "enabled": true,
           "minVersion": "1.0.0",
-          "latestVersion": "1.1.9",
+          "latestVersion": "1.1.11",
           "messages": {
             "critical": {
               "title": "Необходимо обновление",
@@ -228,7 +228,7 @@
         "ios": {
           "enabled": true,
           "minVersion": "1.0.0",
-          "latestVersion": "1.1.9",
+          "latestVersion": "1.1.11",
           "messages": {
             "critical": {
               "title": "Необходимо обновление",
