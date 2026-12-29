@@ -90,7 +90,7 @@ test("updater publishes the v2 brand policy matrix while preserving Goldline roo
       platforms: { ios: policy("1.0.44", "1.1.11"), android: policy("1.0.44", "1.1.11") },
     },
     aurumline: {
-      platforms: { ios: policy("1.0.0", "1.0.69"), android: policy("1.0.0", "1.0.69") },
+      platforms: { ios: policy("1.0.0", "1.0.75"), android: policy("1.0.0", "1.0.69") },
     },
     aurumlight: {
       platforms: { ios: policy("1.0.0", "1.1.11"), android: policy("1.0.0", "1.1.11") },
